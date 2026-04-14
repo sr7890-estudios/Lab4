@@ -9,6 +9,7 @@ class Perro extends Mascota {
 
     @Override
     public void hacersonido() {
+        super.hacersonido();
         System.out.println("Sonido de perro");
     }
 
